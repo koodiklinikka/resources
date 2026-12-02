@@ -16,10 +16,11 @@ description: Koodiklinikkalaisten hyväksi havaitsemia websovelluksia.
 
 ## Web-kehitys
 
-| Nimi                                           | Mitä                                    |
-| ---------------------------------------------- | --------------------------------------- |
-| [Neumorphism](https://neumorphism.io/#ffffff/) | Visuaalinen nettisivun CSS tyylityökalu |
-| [Netlify](https://www.netlify.com/)            | Toimiva nettisivu hosting-alusta        |
+| Nimi                                              | Mitä                                                                                                                        |
+| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| [Neumorphism](https://neumorphism.io/#ffffff/)    | Visuaalinen nettisivun CSS tyylityökalu                                                                                     |
+| [Netlify](https://www.netlify.com/)               | Toimiva nettisivu hosting-alusta                                                                                            |
+| [FrontendAtlas](https://frontendatlas.com/coding) | Selaimessa ratkottavia frontend-koodaustehtäviä (JavaScript, CSS, React, Angular). Englanniksi; osa sisällöstä maksullista. |
 
 ### Kaavioiden piirtelyä
 
